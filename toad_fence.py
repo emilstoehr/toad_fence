@@ -30,7 +30,7 @@ def busiest_night(counts):
     for i in range(len(counts)):
         if counts[i] > counts[best]:
             best = i
-    return best
+    return best + 1
 
 
 def report(name, counts):
