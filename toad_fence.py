@@ -23,7 +23,7 @@ def total_toads(counts):
 def mean_per_night(counts):
     """Return the mean number of toads per night."""
     mean = total_toads(counts) / len(counts)
-    print(mean)
+    return mean
 
 
 def busiest_night(counts):
