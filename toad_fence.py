@@ -9,12 +9,10 @@ count the toads. One number per night, for two sections of the fence.
 section_a = [12, 30, 45, 41, 18, 66, 97, 54, 23, 8]
 section_b = [5, 14, 20, 33, 9, 71, 40, 28, 11, 2]
 
-total = 0   # number of toads
-
 
 def total_toads(counts):
     """Return the total number of toads in all nights."""
-    global total
+    total = 0
     for count in counts:
         total = total + count
     return total
